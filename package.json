@@ -1,0 +1,1 @@
+{"scripts":{"build":"next build"},"dependencies":{"@neondatabase/serverless":"latest","next":"latest","react":"latest","react-dom":"latest"},"devDependencies":{"typescript":"latest","@types/node":"latest","@types/react":"latest"}}
